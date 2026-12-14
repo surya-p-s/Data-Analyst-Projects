@@ -121,8 +121,7 @@ I am a Data Analyst passionate about transforming complex datasets into meaningf
 ## 🔗 Connect With Me
 
 - GitHub: https://github.com/surya-p-s
-- LinkedIn: www.linkedin.com/in/surya-p-s
-
+- LinkedIn: www.linkedin.com/in/surya-pratap
 ---
 
 ⭐ If you find these projects useful, feel free to explore the repositories and give them a star.
